@@ -1,0 +1,2574 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Learn the CryptokiStudio main window: load a PKCS #11 library, browse HSM slots, tokens, mechanisms and keys, and find every menu command and shortcut.">
+      
+      
+        <meta name="author" content="JayKim">
+      
+      
+        <link rel="canonical" href="https://jykim74.github.io/cryptokistudio_man/guide/MAINWINDOW_EN/">
+      
+      
+        <link rel="prev" href="../..">
+      
+      
+        <link rel="next" href="../OPEN_SESSION_DLG_EN/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/CryptokiStudio_64.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>CryptokiStudio Main Window and Menus - CryptokiStudio</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+
+<!--
+<script async src="https://www.googletagmanager.com/gtm.js?id=G-F2PVWTSETP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+//-->
+
+  <meta name="google-site-verification" content="jqVBKeLLARNTt0GWQdD-wTzRhJV0I_VuURZZXuvj1qY" />
+
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#cryptokistudio-main-window" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="CryptokiStudio" class="md-header__button md-logo" aria-label="CryptokiStudio" data-md-component="logo">
+      
+  <img src="../../assets/CryptokiStudio_64.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            CryptokiStudio
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              CryptokiStudio Main Window and Menus
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="CryptokiStudio" class="md-nav__button md-logo" aria-label="CryptokiStudio" data-md-component="logo">
+      
+  <img src="../../assets/CryptokiStudio_64.png" alt="logo">
+
+    </a>
+    CryptokiStudio
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User Guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Main Window
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Main Window
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#parts-of-the-window" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parts of the window
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#load-a-pkcs-11-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Load a PKCS #11 library
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#menus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menus
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menus">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        File
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#view" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        View
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#module" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Module
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objects
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cryptography" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cryptography
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Help
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#right-click-menus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right-click menus
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-works-without-a-license" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What works without a license
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related pages
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Module
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../OPEN_SESSION_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open Session
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CLOSE_SESSION_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Close Session
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../LOGIN_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Login
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../LOGOUT_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logout
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objects
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Objects
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GEN_KEYPAIR_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generate Key Pair
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GEN_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generate Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CREATE_RSA_PUB_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create RSA Public Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CREATE_RSA_PRI_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create RSA Private Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CREATE_EC_PUB_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create ECDSA Public Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CREATE_EC_PRI_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create ECDSA Private Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CREATE_DSA_PUB_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create DSA Public Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CREATE_DSA_PRI_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create DSA Private Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CREATE_PQC_PUB_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create PQC Public Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CREATE_PQC_PRI_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create PQC Private Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cryptography
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Cryptography
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../RAND_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Random
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../DIGEST_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Digest
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SIGN_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Signature
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../VERIFY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verify
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ENCRYPT_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Encrypt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../DECRYPT_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decrypt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../HSM_MAN_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HSM Manager
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Import
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Import
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../IMPORT_CERT_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Import Certificate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../IMPORT_PFX_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Import PFX
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../IMPORT_PRI_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Import Private Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tools
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Tools
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INIT_TOKEN_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Initialize Token
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../OPER_STATE_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operation State
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SET_PIN_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set PIN
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INIT_PIN_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Init PIN
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../WRAP_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wrap Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UNWRAP_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unwrap Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../DERIVE_KEY_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Derive Key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TYPE_NAME_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Type Name
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MAKE_CSR_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Make CSR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CAVP_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CAVP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Help
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SETTINGS_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../LCN_INFO_DLG_EN/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License Information
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#parts-of-the-window" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parts of the window
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#load-a-pkcs-11-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Load a PKCS #11 library
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#menus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menus
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menus">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        File
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#view" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        View
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#module" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Module
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Objects
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cryptography" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cryptography
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Help
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#right-click-menus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right-click menus
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-works-without-a-license" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What works without a license
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-pages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related pages
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="cryptokistudio-main-window">CryptokiStudio Main Window<a class="headerlink" href="#cryptokistudio-main-window" title="Permanent link">&para;</a></h1>
+<p>CryptokiStudio is a desktop tool for working with PKCS #11 (Cryptoki) libraries. The main window is where you load the library of your HSM, smart card, or software token, look at what is inside, and start every other task.</p>
+<p><img alt="CryptokiStudio main window showing the slot tree, the PKCS #11 mechanism table, and the Information and Log panel" src="../../images/mainwindow.png" /></p>
+<h2 id="parts-of-the-window">Parts of the window<a class="headerlink" href="#parts-of-the-window" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tree (left)</strong></td>
+<td>The loaded library, its slots, and the items under each slot: <strong>Token</strong>, <strong>Mechanism</strong>, <strong>Session</strong>, and <strong>Objects</strong>. Under <strong>Objects</strong> you find <strong>Certificate</strong>, <strong>PublicKey</strong>, <strong>PrivateKey</strong>, <strong>SecretKey</strong>, and <strong>Data</strong>.</td>
+</tr>
+<tr>
+<td><strong>Table (right)</strong></td>
+<td>Details of the item you selected in the tree. In the picture, <strong>Mechanism</strong> is selected, so the table lists each mechanism with its ID, smallest and largest key size, and flags.</td>
+</tr>
+<tr>
+<td><strong>Information and Log (bottom)</strong></td>
+<td>The <strong>Information</strong> tab shows details of the selected table row. The <strong>Log</strong> tab shows messages from the program. The <strong>Log</strong> tab needs a license.</td>
+</tr>
+<tr>
+<td><strong>Menus and toolbars (top)</strong></td>
+<td>All commands. The toolbars hold buttons for the commands you use most.</td>
+</tr>
+</tbody>
+</table>
+<p>The title bar shows the edition (<strong>Pro</strong> with a valid license, <strong>Lite</strong> without one) and the path of the loaded library.</p>
+<h2 id="load-a-pkcs-11-library">Load a PKCS #11 library<a class="headerlink" href="#load-a-pkcs-11-library" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Choose <strong>File &gt; Open...</strong> and select the library file from your HSM or token vendor. You can also drag the file into the window. On Windows this is a <code>.dll</code> file, such as <code>softhsm2-x64.dll</code> in the picture.</li>
+<li>Choose <strong>Module &gt; Initialize</strong>, or press <code>Shift+I</code>. CryptokiStudio calls <code>C_Initialize</code>, reads the slots, and adds them to the tree.</li>
+<li>Click a slot, then click <strong>Token</strong> or <strong>Mechanism</strong> to see what the token supports.</li>
+<li>Open a session before you work with keys or data. See <a href="../OPEN_SESSION_DLG_EN/">Open Session</a>.</li>
+<li>Log in if you need private objects. See <a href="../LOGIN_DLG_EN/">Login</a>.</li>
+</ol>
+<p>Only one library can be loaded at a time. To use another one, choose <strong>File &gt; Unload</strong> first.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The library must match the program. A 64-bit build of CryptokiStudio needs a 64-bit PKCS #11 library.</p>
+</div>
+<h2 id="menus">Menus<a class="headerlink" href="#menus" title="Permanent link">&para;</a></h2>
+<p>On macOS, use <code>Command</code> where this guide says <code>Ctrl</code>.</p>
+<h3 id="file">File<a class="headerlink" href="#file" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Shortcut</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>New</strong></td>
+<td><code>Ctrl+N</code></td>
+<td>Opens another CryptokiStudio window.</td>
+</tr>
+<tr>
+<td><strong>Open...</strong></td>
+<td><code>Ctrl+O</code></td>
+<td>Loads a PKCS #11 library.</td>
+</tr>
+<tr>
+<td><strong>Unload</strong></td>
+<td></td>
+<td>Finalizes and unloads the current library after you confirm.</td>
+</tr>
+<tr>
+<td><strong>Show log tab</strong></td>
+<td><code>F2</code></td>
+<td>Shows the Information and Log panel.</td>
+</tr>
+<tr>
+<td><strong>Recent Files</strong></td>
+<td></td>
+<td>Lists up to 10 libraries you opened before.</td>
+</tr>
+<tr>
+<td><strong>Quit</strong></td>
+<td></td>
+<td>Closes the program.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="view">View<a class="headerlink" href="#view" title="Permanent link">&para;</a></h3>
+<p>This menu appears only with a valid license. Use it to choose which buttons the toolbars show. Hiding a button does not remove the command from its menu.</p>
+<h3 id="module">Module<a class="headerlink" href="#module" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Shortcut</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Initialize</strong></td>
+<td><code>Shift+I</code></td>
+<td>Calls <code>C_Initialize</code> and lists the slots.</td>
+</tr>
+<tr>
+<td><strong>Finalize</strong></td>
+<td><code>Shift+F</code></td>
+<td>Calls <code>C_Finalize</code>.</td>
+</tr>
+<tr>
+<td><a href="../OPEN_SESSION_DLG_EN/">Open Session</a></td>
+<td><code>Shift+O</code></td>
+<td>Opens a session on the selected slot.</td>
+</tr>
+<tr>
+<td><a href="../CLOSE_SESSION_DLG_EN/">Close Session</a></td>
+<td><code>Shift+C</code></td>
+<td>Closes the session of the selected slot.</td>
+</tr>
+<tr>
+<td><a href="../CLOSE_SESSION_DLG_EN/">Close All Sessions</a></td>
+<td><code>Shift+Q</code></td>
+<td>Closes all sessions of the selected slot.</td>
+</tr>
+<tr>
+<td><a href="../LOGIN_DLG_EN/">Login</a></td>
+<td><code>Shift+L</code></td>
+<td>Logs in as a user or Security Officer.</td>
+</tr>
+<tr>
+<td><a href="../LOGOUT_DLG_EN/">Logout</a></td>
+<td><code>Shift+T</code></td>
+<td>Logs out.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="objects">Objects<a class="headerlink" href="#objects" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Shortcut</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../GEN_KEYPAIR_DLG_EN/">Generate Key Pair</a></td>
+<td><code>Ctrl+Alt+A</code></td>
+<td>Generates a public and private key on the token.</td>
+</tr>
+<tr>
+<td><a href="../GEN_KEY_DLG_EN/">Generate Key</a></td>
+<td><code>Ctrl+Alt+B</code></td>
+<td>Generates a secret key on the token.</td>
+</tr>
+<tr>
+<td><strong>Create Data</strong></td>
+<td><code>Ctrl+Alt+C</code></td>
+<td>Creates a data object.</td>
+</tr>
+<tr>
+<td><a href="../CREATE_RSA_PUB_KEY_DLG_EN/">Create RSA Public Key</a></td>
+<td><code>Ctrl+Alt+D</code></td>
+<td>Stores an RSA public key.</td>
+</tr>
+<tr>
+<td><a href="../CREATE_RSA_PRI_KEY_DLG_EN/">Create RSA Private Key</a></td>
+<td><code>Ctrl+Alt+E</code></td>
+<td>Stores an RSA private key.</td>
+</tr>
+<tr>
+<td><a href="../CREATE_EC_PUB_KEY_DLG_EN/">Create ECDSA Public Key</a></td>
+<td><code>Ctrl+Alt+F</code></td>
+<td>Stores an elliptic curve public key.</td>
+</tr>
+<tr>
+<td><a href="../CREATE_EC_PRI_KEY_DLG_EN/">Create ECDSA Private Key</a></td>
+<td><code>Ctrl+Alt+G</code></td>
+<td>Stores an elliptic curve private key.</td>
+</tr>
+<tr>
+<td><strong>Creating an EdDSA public key / private key</strong></td>
+<td><code>Ctrl+Alt+P</code> / <code>Ctrl+Alt+Q</code></td>
+<td>Stores an Ed25519 or Ed448 key.</td>
+</tr>
+<tr>
+<td><a href="../CREATE_DSA_PUB_KEY_DLG_EN/">Creating a DSA public key</a></td>
+<td></td>
+<td>Stores a DSA public key.</td>
+</tr>
+<tr>
+<td><a href="../CREATE_DSA_PRI_KEY_DLG_EN/">Creating a DSA private key</a></td>
+<td></td>
+<td>Stores a DSA private key.</td>
+</tr>
+<tr>
+<td><a href="../CREATE_PQC_PUB_KEY_DLG_EN/">Creating a PQC public key</a></td>
+<td></td>
+<td>Stores a post-quantum public key.</td>
+</tr>
+<tr>
+<td><a href="../CREATE_PQC_PRI_KEY_DLG_EN/">Creating a PQC private key</a></td>
+<td></td>
+<td>Stores a post-quantum private key.</td>
+</tr>
+<tr>
+<td><strong>Create Key</strong></td>
+<td><code>Ctrl+Alt+J</code></td>
+<td>Stores a secret key from a known value.</td>
+</tr>
+<tr>
+<td><strong>Destroy Object</strong></td>
+<td><code>Ctrl+Alt+K</code></td>
+<td>Deletes an object from the token.</td>
+</tr>
+<tr>
+<td><strong>Edit Object</strong></td>
+<td><code>Ctrl+Alt+L</code></td>
+<td>Reads or changes one attribute of an object.</td>
+</tr>
+<tr>
+<td><strong>Edit Attribute List</strong></td>
+<td><code>Ctrl+Alt+M</code></td>
+<td>Works with several attributes of an object at once.</td>
+</tr>
+<tr>
+<td><strong>Copy Object</strong></td>
+<td><code>Ctrl+Alt+N</code></td>
+<td>Copies an object.</td>
+</tr>
+<tr>
+<td><strong>Find Objects</strong></td>
+<td><code>Ctrl+Alt+O</code></td>
+<td>Searches for objects by attribute.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cryptography">Cryptography<a class="headerlink" href="#cryptography" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Shortcut</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../RAND_DLG_EN/">Random</a></td>
+<td><code>Shift+R</code></td>
+<td>Generates random bytes.</td>
+</tr>
+<tr>
+<td><a href="../DIGEST_DLG_EN/">Digest</a></td>
+<td></td>
+<td>Calculates a hash.</td>
+</tr>
+<tr>
+<td><a href="../SIGN_DLG_EN/">Signature</a></td>
+<td><code>Shift+S</code></td>
+<td>Signs data or a file.</td>
+</tr>
+<tr>
+<td><a href="../VERIFY_DLG_EN/">Verify</a></td>
+<td><code>Shift+V</code></td>
+<td>Checks a signature.</td>
+</tr>
+<tr>
+<td><a href="../ENCRYPT_DLG_EN/">Encrypt</a></td>
+<td><code>Shift+E</code></td>
+<td>Encrypts data or a file.</td>
+</tr>
+<tr>
+<td><a href="../DECRYPT_DLG_EN/">Decrypt</a></td>
+<td><code>Shift+D</code></td>
+<td>Decrypts data or a file.</td>
+</tr>
+<tr>
+<td><a href="../HSM_MAN_DLG_EN/">HSM Manager</a></td>
+<td></td>
+<td>Lists and manages certificates and keys.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="import">Import<a class="headerlink" href="#import" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Shortcut</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../IMPORT_CERT_DLG_EN/">Import Certificate</a></td>
+<td></td>
+<td>Stores an X.509 certificate on the token.</td>
+</tr>
+<tr>
+<td><a href="../IMPORT_PFX_DLG_EN/">Import PFX</a></td>
+<td><code>Ctrl+Shift+X</code></td>
+<td>Stores the certificate and keys of a PFX (PKCS #12) file.</td>
+</tr>
+<tr>
+<td><a href="../IMPORT_PRI_KEY_DLG_EN/">Import Private Key</a></td>
+<td><code>Ctrl+Shift+P</code></td>
+<td>Stores a private key from a file.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="tools">Tools<a class="headerlink" href="#tools" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Shortcut</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../INIT_TOKEN_DLG_EN/">Initialize Token</a></td>
+<td><code>Ctrl+Shift+I</code></td>
+<td>Erases a token and sets its label and SO PIN.</td>
+</tr>
+<tr>
+<td><a href="../OPER_STATE_DLG_EN/">Operation State</a></td>
+<td><code>Ctrl+Shift+O</code></td>
+<td>Saves or restores the state of a running operation.</td>
+</tr>
+<tr>
+<td><a href="../SET_PIN_DLG_EN/">Set PIN</a></td>
+<td><code>Ctrl+Shift+S</code></td>
+<td>Changes a PIN.</td>
+</tr>
+<tr>
+<td><a href="../INIT_PIN_DLG_EN/">Init PIN</a></td>
+<td><code>Ctrl+Shift+N</code></td>
+<td>Sets the first user PIN.</td>
+</tr>
+<tr>
+<td><a href="../WRAP_KEY_DLG_EN/">Wrap Key</a></td>
+<td><code>Ctrl+Shift+W</code></td>
+<td>Exports a key in encrypted form.</td>
+</tr>
+<tr>
+<td><a href="../UNWRAP_KEY_DLG_EN/">Unwrap Key</a></td>
+<td><code>Ctrl+Shift+U</code></td>
+<td>Imports a wrapped key.</td>
+</tr>
+<tr>
+<td><a href="../DERIVE_KEY_DLG_EN/">Derive Key</a></td>
+<td><code>Ctrl+Shift+D</code></td>
+<td>Derives a new key from an existing one.</td>
+</tr>
+<tr>
+<td><a href="../TYPE_NAME_DLG_EN/">Type Name</a></td>
+<td><code>Ctrl+Shift+T</code></td>
+<td>Looks up the name of a PKCS #11 code.</td>
+</tr>
+<tr>
+<td><a href="../MAKE_CSR_DLG_EN/">Make CSR</a></td>
+<td><code>Ctrl+Shift+R</code></td>
+<td>Creates a certificate signing request.</td>
+</tr>
+<tr>
+<td><a href="../CAVP_DLG_EN/">CAVP</a></td>
+<td></td>
+<td>Runs CAVP and ACVP algorithm tests.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="help">Help<a class="headerlink" href="#help" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Shortcut</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Clear Log</strong></td>
+<td><code>F9</code></td>
+<td>Empties the <strong>Log</strong> tab. Needs a license.</td>
+</tr>
+<tr>
+<td><strong>Log</strong></td>
+<td><code>F10</code></td>
+<td>Pauses or resumes logging. Needs a license.</td>
+</tr>
+<tr>
+<td><a href="../SETTINGS_DLG_EN/">Settings</a></td>
+<td></td>
+<td>Changes program settings.</td>
+</tr>
+<tr>
+<td><a href="../LCN_INFO_DLG_EN/">License Information</a></td>
+<td></td>
+<td>Shows, requests, or updates your license.</td>
+</tr>
+<tr>
+<td><strong>Manual</strong></td>
+<td></td>
+<td>Opens this manual in your browser.</td>
+</tr>
+<tr>
+<td><strong>Report a Bug or Issue</strong>, <strong>Q and A</strong></td>
+<td></td>
+<td>Opens the project pages on GitHub.</td>
+</tr>
+<tr>
+<td><strong>About CryptokiStudio</strong></td>
+<td><code>F1</code></td>
+<td>Shows the version.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="right-click-menus">Right-click menus<a class="headerlink" href="#right-click-menus" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>In the tree</strong>, right-click an item to see commands for that type. For example, right-click a slot for session and login commands, or <strong>PrivateKey</strong> for <strong>Sign</strong>, <strong>Decrypt</strong>, and <strong>MakeCSR</strong>.</li>
+<li><strong>In the table</strong>, right-click an object to see <strong>View Object</strong>, <strong>Edit Attribute</strong>, <strong>Edit Attribute List</strong>, <strong>Delete Object</strong>, and <strong>Copy Object</strong>. Certificates and keys add their own commands, such as <strong>Export Certificate</strong>, <strong>Verify</strong>, or <strong>Sign</strong>.</li>
+</ul>
+<h2 id="what-works-without-a-license">What works without a license<a class="headerlink" href="#what-works-without-a-license" title="Permanent link">&para;</a></h2>
+<p>Without a valid license you can still load a library, browse slots and objects, open and close sessions, log in, and generate keys. Commands that create keys from known values, edit, delete, sign, verify, encrypt, decrypt, import, wrap, or manage PINs are disabled. See <a href="../LCN_INFO_DLG_EN/">License Information</a>.</p>
+<h2 id="related-pages">Related pages<a class="headerlink" href="#related-pages" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../OPEN_SESSION_DLG_EN/">Open Session</a>: the next step after you load a library</li>
+<li><a href="../HSM_MAN_DLG_EN/">HSM Manager</a>: see all keys and certificates in one window</li>
+<li><a href="../SETTINGS_DLG_EN/">Settings</a>: change the font, language, and log level</li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2016 - 2026 <a href="mailto:jykim74@gmail.com">JayKim</a>, Maintained by the <a href="https://jykim74.github.io/wiki">JKLab</a>.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>

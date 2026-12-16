@@ -1,0 +1,8 @@
+1. 영문 마크다운 문서
+2. 구글 검색 최적화
+3. cryptokistudio_man/docs/images 이미지에 해당 하는 각각의 문서 CryptokiStudio 소스 참조해서 메뉴얼 만들어줘
+4. 해당 이미지도 문서에 포함해줘
+5. 영문은 쉽고 상세 하게 설명해줘
+6. 파일명은 cryptokiman_manual/docs/user_guide 참조해줘
+7. mkdocs.yml 파일에 메뉴 연결해줘
+8. /Users/jykim/work/venv_mkdocs/cryptokistudio_man/docs/guide 폴더에 복사해줘

@@ -1,1 +1,80 @@
-site_name: My Docs
+site_name: CryptokiStudio
+site_url: https://jykim74.github.io/cryptokistudio_man/
+site_description: CryptokiStudio manual. Learn how to manage HSMs, smart cards, tokens, keys, and certificates with a graphical PKCS #11 (Cryptoki) tool.
+site_author: JayKim
+
+theme:
+  name: material
+  language: en
+  favicon: assets/CryptokiStudio_64.png
+  custom_dir: overrides
+  logo: assets/CryptokiStudio_64.png
+  palette:
+    primary: blue
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+
+  - User Guide:
+    - Main Window: guide/MAINWINDOW_EN.md
+
+    - Module:
+      - Open Session: guide/OPEN_SESSION_DLG_EN.md
+      - Close Session: guide/CLOSE_SESSION_DLG_EN.md
+      - Login: guide/LOGIN_DLG_EN.md
+      - Logout: guide/LOGOUT_DLG_EN.md
+
+    - Objects:
+      - Generate Key Pair: guide/GEN_KEYPAIR_DLG_EN.md
+      - Generate Key: guide/GEN_KEY_DLG_EN.md
+      - Create RSA Public Key: guide/CREATE_RSA_PUB_KEY_DLG_EN.md
+      - Create RSA Private Key: guide/CREATE_RSA_PRI_KEY_DLG_EN.md
+      - Create ECDSA Public Key: guide/CREATE_EC_PUB_KEY_DLG_EN.md
+      - Create ECDSA Private Key: guide/CREATE_EC_PRI_KEY_DLG_EN.md
+      - Create DSA Public Key: guide/CREATE_DSA_PUB_KEY_DLG_EN.md
+      - Create DSA Private Key: guide/CREATE_DSA_PRI_KEY_DLG_EN.md
+      - Create PQC Public Key: guide/CREATE_PQC_PUB_KEY_DLG_EN.md
+      - Create PQC Private Key: guide/CREATE_PQC_PRI_KEY_DLG_EN.md
+
+    - Cryptography:
+      - Random: guide/RAND_DLG_EN.md
+      - Digest: guide/DIGEST_DLG_EN.md
+      - Signature: guide/SIGN_DLG_EN.md
+      - Verify: guide/VERIFY_DLG_EN.md
+      - Encrypt: guide/ENCRYPT_DLG_EN.md
+      - Decrypt: guide/DECRYPT_DLG_EN.md
+      - HSM Manager: guide/HSM_MAN_DLG_EN.md
+
+    - Import:
+      - Import Certificate: guide/IMPORT_CERT_DLG_EN.md
+      - Import PFX: guide/IMPORT_PFX_DLG_EN.md
+      - Import Private Key: guide/IMPORT_PRI_KEY_DLG_EN.md
+
+    - Tools:
+      - Initialize Token: guide/INIT_TOKEN_DLG_EN.md
+      - Operation State: guide/OPER_STATE_DLG_EN.md
+      - Set PIN: guide/SET_PIN_DLG_EN.md
+      - Init PIN: guide/INIT_PIN_DLG_EN.md
+      - Wrap Key: guide/WRAP_KEY_DLG_EN.md
+      - Unwrap Key: guide/UNWRAP_KEY_DLG_EN.md
+      - Derive Key: guide/DERIVE_KEY_DLG_EN.md
+      - Type Name: guide/TYPE_NAME_DLG_EN.md
+      - Make CSR: guide/MAKE_CSR_DLG_EN.md
+      - CAVP: guide/CAVP_DLG_EN.md
+
+    - Help:
+      - Settings: guide/SETTINGS_DLG_EN.md
+      - License Information: guide/LCN_INFO_DLG_EN.md
+
+# Copyright
+copyright: Copyright &copy; 2016 - 2026 <a href="mailto:jykim74@gmail.com">JayKim</a>, Maintained by the <a href="https://jykim74.github.io/wiki">JKLab</a>.

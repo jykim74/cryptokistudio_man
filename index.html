@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Explore CryptokiMan, a graphical PKCS #11 manager for inspecting tokens and HSMs, managing keys, and testing cryptographic operations.">
+        <meta name="description" content="CryptokiStudio is a graphical PKCS #11 tool to manage HSM keys and certificates, sign and encrypt data, and test tokens on Windows, macOS and Linux.">
       
       
         <meta name="author" content="JayKim">
@@ -27,7 +27,7 @@
     
     
       
-        <title>PKCS #11 Manager and HSM Testing Tool - CryptokiStudio</title>
+        <title>PKCS #11 Tool for HSMs and Smart Cards - CryptokiStudio</title>
       
     
     
@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cryptokiman" class="md-skip">
+        <a href="#cryptokistudio-manual" class="md-skip">
           Skip to content
         </a>
       
@@ -131,7 +131,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              PKCS #11 Manager and HSM Testing Tool
+              PKCS #11 Tool for HSMs and Smart Cards
             
           </span>
         </div>
@@ -294,74 +294,13 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="What you can do">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#inspect-a-cryptoki-module-and-token" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Inspect a Cryptoki module and token
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#manage-sessions-and-authentication" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Manage sessions and authentication
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#create-and-manage-objects" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Create and manage objects
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#run-cryptographic-operations" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Run cryptographic operations
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#import-certificates-and-keys" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Import certificates and keys
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
-  <a href="#typical-workflow" class="md-nav__link">
+  <a href="#what-you-need" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Typical workflow
+        What you need
       
     </span>
   </a>
@@ -369,10 +308,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#main-window" class="md-nav__link">
+  <a href="#get-started-in-five-steps" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Main window
+        Get started in five steps
       
     </span>
   </a>
@@ -380,10 +319,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#compatibility-and-testing" class="md-nav__link">
+  <a href="#pkcs-11-words-you-will-see" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Compatibility and testing
+        PKCS #11 words you will see
       
     </span>
   </a>
@@ -391,10 +330,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#related-dialog-guides" class="md-nav__link">
+  <a href="#lite-and-pro" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Related dialog guides
+        Lite and Pro
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Get help
       
     </span>
   </a>
@@ -2056,74 +2006,13 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="What you can do">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#inspect-a-cryptoki-module-and-token" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Inspect a Cryptoki module and token
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#manage-sessions-and-authentication" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Manage sessions and authentication
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#create-and-manage-objects" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Create and manage objects
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#run-cryptographic-operations" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Run cryptographic operations
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#import-certificates-and-keys" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Import certificates and keys
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
 </li>
       
         <li class="md-nav__item">
-  <a href="#typical-workflow" class="md-nav__link">
+  <a href="#what-you-need" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Typical workflow
+        What you need
       
     </span>
   </a>
@@ -2131,10 +2020,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#main-window" class="md-nav__link">
+  <a href="#get-started-in-five-steps" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Main window
+        Get started in five steps
       
     </span>
   </a>
@@ -2142,10 +2031,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#compatibility-and-testing" class="md-nav__link">
+  <a href="#pkcs-11-words-you-will-see" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Compatibility and testing
+        PKCS #11 words you will see
       
     </span>
   </a>
@@ -2153,10 +2042,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#related-dialog-guides" class="md-nav__link">
+  <a href="#lite-and-pro" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Related dialog guides
+        Lite and Pro
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Get help
       
     </span>
   </a>
@@ -2180,48 +2080,127 @@
 
 
 
-<h1 id="cryptokiman">CryptokiMan<a class="headerlink" href="#cryptokiman" title="Permanent link">&para;</a></h1>
-<p><strong>CryptokiMan</strong> is a graphical manager and test utility for PKCS #11 (Cryptoki) libraries. It connects to a Cryptoki module supplied by a token or HSM vendor and provides a visual way to inspect slots, tokens, mechanisms, sessions, and cryptographic objects, then invoke supported PKCS #11 operations.</p>
-<p>The information and download links in this guide are based on the supplied project index. The screenshots and feature descriptions reflect the CryptokiMan source and its user interface. Availability of an operation depends on the module, token, permissions, and license.</p>
-<p><img alt="CryptokiMan main window" src="images/mainwindow.png" /></p>
+<h1 id="cryptokistudio-manual">CryptokiStudio Manual<a class="headerlink" href="#cryptokistudio-manual" title="Permanent link">&para;</a></h1>
+<p>CryptokiStudio is a desktop program for working with HSMs, smart cards, and software tokens through PKCS #11, also called Cryptoki. You can see what is on a token, manage keys and certificates, and run cryptographic operations without writing code.</p>
+<p><img alt="CryptokiStudio main window showing the slots of a SoftHSM token and its PKCS #11 mechanisms" src="images/mainwindow.png" /></p>
 <h2 id="what-you-can-do">What you can do<a class="headerlink" href="#what-you-can-do" title="Permanent link">&para;</a></h2>
-<h3 id="inspect-a-cryptoki-module-and-token">Inspect a Cryptoki module and token<a class="headerlink" href="#inspect-a-cryptoki-module-and-token" title="Permanent link">&para;</a></h3>
-<p>Load a vendor-provided PKCS #11 library and browse its module information, slots, tokens, mechanisms, and sessions. CryptokiMan presents properties in a field-and-value table and shows contextual information in the Information and Log panels.</p>
-<h3 id="manage-sessions-and-authentication">Manage sessions and authentication<a class="headerlink" href="#manage-sessions-and-authentication" title="Permanent link">&para;</a></h3>
-<p>Open read-only or read/write sessions, close one or all sessions for a token, log in as a user or security officer, and log out. PIN management tools provide token initialization, user-PIN initialization, and PIN changes where supported.</p>
-<h3 id="create-and-manage-objects">Create and manage objects<a class="headerlink" href="#create-and-manage-objects" title="Permanent link">&para;</a></h3>
-<p>The Objects menu supports key generation, key-pair generation, creation of data objects and key objects, object search, copy, attribute editing, and object destruction. The source includes dialogs for RSA, EC/ECDSA, EDDSA, DSA, and post-quantum cryptography (PQC) public and private key objects.</p>
-<p>Objects are held and governed by the selected token. Whether an attribute can be changed, an object can be copied, or key material can be exported is subject to the module and token policy.</p>
-<h3 id="run-cryptographic-operations">Run cryptographic operations<a class="headerlink" href="#run-cryptographic-operations" title="Permanent link">&para;</a></h3>
-<p>CryptokiMan provides interfaces for random-number generation, message digests, signing, signature verification, encryption, and decryption. Operation dialogs allow a user to select a mechanism and key, enter parameters, and provide data directly or from files. Some operations support multi-part processing.</p>
-<p>Additional tools include key wrapping and unwrapping, key derivation, operation-state handling, CSR creation, CAVP utilities, and an HSM management interface.</p>
-<h3 id="import-certificates-and-keys">Import certificates and keys<a class="headerlink" href="#import-certificates-and-keys" title="Permanent link">&para;</a></h3>
-<p>Import workflows are available for certificates, PKCS #12/PFX bundles, and supported private-key files. Import dialogs let the user configure attributes for the resulting certificate and key objects.</p>
-<h2 id="typical-workflow">Typical workflow<a class="headerlink" href="#typical-workflow" title="Permanent link">&para;</a></h2>
-<ol>
-<li>Install or locate the PKCS #11 library for the token or HSM you intend to use.</li>
-<li>Start CryptokiMan and choose <strong>File &gt; Open...</strong> to load that library. A library file can also be dragged into the main window.</li>
-<li>Browse the navigation tree and select a slot or token to inspect its information and supported mechanisms.</li>
-<li>Choose <strong>Module &gt; Open Session</strong>. Select read/write access only when the operation requires it and the token allows it.</li>
-<li>Log in when the operation requires authentication. Select the correct role and use the PIN assigned for that role.</li>
-<li>Select an object category or use the relevant menu to run an operation. Review details, status, and errors in the Information and Log panels.</li>
-<li>Close the session when finished. Unload the Cryptoki library before loading a different module.</li>
-</ol>
-<p>Only one Cryptoki library can be loaded at a time. <strong>Initialize Token</strong> can erase existing token data; use it only when you intend to initialize that token.</p>
-<h2 id="main-window">Main window<a class="headerlink" href="#main-window" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Look at slots, tokens, mechanisms, and objects</td>
+<td><a href="guide/MAINWINDOW_EN/">Main Window</a></td>
+</tr>
+<tr>
+<td>Generate RSA, EC, DSA, DH, and post-quantum key pairs</td>
+<td><a href="guide/GEN_KEYPAIR_DLG_EN/">Generate Key Pair</a></td>
+</tr>
+<tr>
+<td>Generate AES and other secret keys</td>
+<td><a href="guide/GEN_KEY_DLG_EN/">Generate Key</a></td>
+</tr>
+<tr>
+<td>Sign data and check signatures</td>
+<td><a href="guide/SIGN_DLG_EN/">Signature</a>, <a href="guide/VERIFY_DLG_EN/">Verify</a></td>
+</tr>
+<tr>
+<td>Encrypt and decrypt text or files</td>
+<td><a href="guide/ENCRYPT_DLG_EN/">Encrypt</a>, <a href="guide/DECRYPT_DLG_EN/">Decrypt</a></td>
+</tr>
+<tr>
+<td>Import certificates and keys</td>
+<td><a href="guide/IMPORT_CERT_DLG_EN/">Import Certificate</a>, <a href="guide/IMPORT_PFX_DLG_EN/">Import PFX</a>, <a href="guide/IMPORT_PRI_KEY_DLG_EN/">Import Private Key</a></td>
+</tr>
+<tr>
+<td>Request a certificate for a key on the token</td>
+<td><a href="guide/MAKE_CSR_DLG_EN/">Make CSR</a></td>
+</tr>
+<tr>
+<td>Back up or move a key in encrypted form</td>
+<td><a href="guide/WRAP_KEY_DLG_EN/">Wrap Key</a>, <a href="guide/UNWRAP_KEY_DLG_EN/">Unwrap Key</a></td>
+</tr>
+<tr>
+<td>Prepare a token and manage its PINs</td>
+<td><a href="guide/INIT_TOKEN_DLG_EN/">Initialize Token</a>, <a href="guide/INIT_PIN_DLG_EN/">Init PIN</a>, <a href="guide/SET_PIN_DLG_EN/">Set PIN</a></td>
+</tr>
+<tr>
+<td>Test algorithms with CAVP and ACVP files</td>
+<td><a href="guide/CAVP_DLG_EN/">CAVP</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-you-need">What you need<a class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Navigation tree:</strong> Shows the loaded library and its slots, tokens, mechanisms, sessions, and objects.</li>
-<li><strong>Details table:</strong> Shows properties for the selected tree item or lists objects. Select an object row to inspect it; double-click or right-click for available object actions.</li>
-<li><strong>Information tab:</strong> Displays information and details for the current selection.</li>
-<li><strong>Log tab:</strong> Displays application and operation messages. The dock can be shown from <strong>File &gt; Show log tab</strong>.</li>
-<li><strong>Menus and toolbars:</strong> Provide File, Module, Objects, Cryptography, Import, Tools, and Help commands. The View menu can show or hide toolbar buttons when available.</li>
+<li>A computer with Windows, macOS, or Linux.</li>
+<li>The PKCS #11 library of your HSM, smart card, or token. The vendor provides this file.</li>
+<li>The user PIN, if you want to work with private keys.</li>
 </ul>
-<h2 id="compatibility-and-testing">Compatibility and testing<a class="headerlink" href="#compatibility-and-testing" title="Permanent link">&para;</a></h2>
-<p>CryptokiMan operates through the PKCS #11 library that you load. It does not replace that library or the token's policy. Mechanisms and operations shown by the application may be unsupported or restricted by a particular token.</p>
-<p>The supplied project index says the application was tested with a library downloaded from <a href="https://www.opendnssec.org/softhsm/">SoftHSM</a>. SoftHSM provides a software token useful for development and testing; a vendor module may behave differently.</p>
-<h2 id="related-dialog-guides">Related dialog guides<a class="headerlink" href="#related-dialog-guides" title="Permanent link">&para;</a></h2>
-<p>The <code>md</code> folder contains English guides for the main window and individual dialogs, including session management, login, key generation, object management, cryptographic operations, imports, token tools, settings, and licensing. Each dialog guide includes its matching screenshot from the <code>images</code> folder.</p>
-<p><a href="https://myhits.vercel.app"><img alt="cryptokiman" src="https://myhits.vercel.app/api/hit/https%3A%2F%2Fjykim74.github.io%2Fcryptokiman_manual?color=purple&amp;label=cryptokiman&amp;size=small" /></a></p>
+<p>No hardware? You can learn and test with a software token such as <a href="https://www.opendnssec.org/softhsm/">SoftHSM</a>. The pictures in this manual use SoftHSM.</p>
+<h2 id="get-started-in-five-steps">Get started in five steps<a class="headerlink" href="#get-started-in-five-steps" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Choose <strong>File &gt; Open...</strong> and select your PKCS #11 library.</li>
+<li>Choose <strong>Module &gt; Initialize</strong>. The slots appear in the tree on the left.</li>
+<li>Select a slot and <a href="guide/OPEN_SESSION_DLG_EN/">open a session</a>.</li>
+<li><a href="guide/LOGIN_DLG_EN/">Log in</a> with your user PIN.</li>
+<li>Click <strong>Objects</strong> in the tree to see your keys and certificates, or open the <a href="guide/HSM_MAN_DLG_EN/">HSM Manager</a>.</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Using a new token?</p>
+<p>A new token must be prepared first. <a href="guide/INIT_TOKEN_DLG_EN/">Initialize the token</a>, then log in as Security Officer and <a href="guide/INIT_PIN_DLG_EN/">set the user PIN</a>.</p>
+</div>
+<h2 id="pkcs-11-words-you-will-see">PKCS #11 words you will see<a class="headerlink" href="#pkcs-11-words-you-will-see" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Library</strong> (module)</td>
+<td>The file from the vendor that lets programs talk to the device.</td>
+</tr>
+<tr>
+<td><strong>Slot</strong></td>
+<td>A place where a token can be, such as a card reader.</td>
+</tr>
+<tr>
+<td><strong>Token</strong></td>
+<td>The device, or the part of it, that stores keys.</td>
+</tr>
+<tr>
+<td><strong>Session</strong></td>
+<td>The connection between the program and a token.</td>
+</tr>
+<tr>
+<td><strong>Object</strong></td>
+<td>Something stored on the token: a certificate, key, or data.</td>
+</tr>
+<tr>
+<td><strong>Attribute</strong></td>
+<td>A property of an object, such as its label or whether it can sign.</td>
+</tr>
+<tr>
+<td><strong>Mechanism</strong></td>
+<td>An algorithm and how it is used, such as <code>CKM_AES_CBC_PAD</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>To find the name of an error number or mechanism code, use <a href="guide/TYPE_NAME_DLG_EN/">Type Name</a>.</p>
+<h2 id="lite-and-pro">Lite and Pro<a class="headerlink" href="#lite-and-pro" title="Permanent link">&para;</a></h2>
+<p>CryptokiStudio runs as <strong>Lite</strong> without a license. You can browse tokens, log in, and generate keys. A license turns it into <strong>Pro</strong>, which adds signing, encryption, imports, key wrapping, and more. See the <a href="guide/LCN_INFO_DLG_EN/#what-needs-a-license">full comparison</a>.</p>
+<p>What works also depends on your token. CryptokiStudio can use only the functions that the token and its library support.</p>
+<h2 id="get-help">Get help<a class="headerlink" href="#get-help" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://github.com/jykim74/CryptokiStudio/issues/new">Report a bug or issue</a></li>
+<li><a href="https://github.com/jykim74/CryptokiStudio/discussions">Ask a question</a></li>
+</ul>
 
 
 

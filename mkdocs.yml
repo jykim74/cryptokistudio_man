@@ -15,6 +15,11 @@ theme:
 plugins:
   - search
 
+extra:
+  analytics:
+    provider: google
+    property: G-ZRY338P6TE
+
 markdown_extensions:
   - admonition
   - attr_list

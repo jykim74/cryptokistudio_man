@@ -35,15 +35,14 @@ Review the installation settings. Select **Back** if you need to change the dest
 
 Allow the Setup Wizard to complete the installation. Keep the wizard open while the progress indicator is active.
 
-![CryptokiMan installation in progress](more_images/install_win_4.png)
-
 *The wizard shows installation progress.*
 
 ## 5. Finish
 
 When the completion page appears, select **Finish** to close the Setup Wizard.
 
-![CryptokiMan installation complete](more_images/install_win_5.png)
+![CryptokiMan installation in progress](more_images/install_win_4.png)
+
 
 *The completion page confirms that the Setup Wizard has finished.*
 

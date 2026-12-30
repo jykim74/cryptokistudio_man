@@ -2,6 +2,7 @@ site_name: CryptokiStudio
 site_url: https://jykim74.github.io/cryptokistudio_man/
 site_description: CryptokiStudio manual. Learn how to manage HSMs, smart cards, tokens, keys, and certificates with a graphical PKCS #11 (Cryptoki) tool.
 site_author: JayKim
+use_directory_urls: false
 
 theme:
   name: material
